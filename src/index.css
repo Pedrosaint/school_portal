@@ -97,8 +97,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.main input:focus+label,
-.main input:not(:placeholder-shown)+label {
+.main input:focus + label,
+.main input:not(:placeholder-shown) + label {
   top: -2px;
   font-size: 15px;
   color: #545454;
@@ -124,8 +124,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.password-field input:focus+label,
-.password-field input:not(:placeholder-shown)+label {
+.password-field input:focus + label,
+.password-field input:not(:placeholder-shown) + label {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -172,8 +172,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.lname input:focus+span,
-.lname input:not(:placeholder-shown)+span {
+.lname input:focus + span,
+.lname input:not(:placeholder-shown) + span {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -218,8 +218,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.fname input:focus+span,
-.fname input:not(:placeholder-shown)+span {
+.fname input:focus + span,
+.fname input:not(:placeholder-shown) + span {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -264,8 +264,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.email input:focus+span,
-.email input:not(:placeholder-shown)+span {
+.email input:focus + span,
+.email input:not(:placeholder-shown) + span {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -310,8 +310,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.phone input:focus+span,
-.phone input:not(:placeholder-shown)+span {
+.phone input:focus + span,
+.phone input:not(:placeholder-shown) + span {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -347,8 +347,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.password-signup input:focus+label,
-.password-signup input:not(:placeholder-shown)+label {
+.password-signup input:focus + label,
+.password-signup input:not(:placeholder-shown) + label {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -399,8 +399,8 @@ body {
   transition: all 0.3s ease-out;
 }
 
-.form input:focus+label,
-.form input:not(:placeholder-shown)+label {
+.form input:focus + label,
+.form input:not(:placeholder-shown) + label {
   top: -2px !important;
   font-size: 15px !important;
   color: #545454 !important;
@@ -424,10 +424,13 @@ body {
   /* Adjust width */
   height: 100px;
   /* Adjust height */
-  background: linear-gradient(to right, rgba(3, 84, 235, 0.7), transparent),
-    radial-gradient(farthest-side,
+  background:
+    linear-gradient(to right, rgba(3, 84, 235, 0.7), transparent),
+    radial-gradient(
+      farthest-side,
       rgba(96, 139, 219, 0.6) 40%,
-      rgba(255, 255, 255, 0) 70%);
+      rgba(255, 255, 255, 0) 70%
+    );
   z-index: -1;
   /* Send it behind the form */
   filter: blur(50px);
@@ -442,10 +445,13 @@ body {
   /* Adjust width */
   height: 60px;
   /* Adjust height */
-  background: linear-gradient(to right, rgba(60, 121, 233, 0.7), transparent),
-    radial-gradient(ellipse at top left,
+  background:
+    linear-gradient(to right, rgba(60, 121, 233, 0.7), transparent),
+    radial-gradient(
+      ellipse at top left,
       rgba(96, 139, 219, 0.6) 40%,
-      rgba(255, 255, 255, 0) 70%);
+      rgba(255, 255, 255, 0) 70%
+    );
   z-index: -1;
   /* Send it behind the form */
   filter: blur(40px);

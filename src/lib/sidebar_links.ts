@@ -18,5 +18,5 @@ export interface MenuItem {
 
 export const userMenu: MenuItem[] = [
   { label: "News", path: "/dashboard/news", icon: Newspaper },
-  { label: "Academic Calendar", path: "/dashboard/calendar", icon: Calendar },
+  // { label: "Academic Calendar", path: "/dashboard/calendar", icon: Calendar },
 ];

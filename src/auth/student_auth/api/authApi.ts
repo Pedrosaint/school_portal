@@ -3,20 +3,6 @@ import { getSecureItem } from "../../../utils/secureStorage";
 
 const BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
-interface LoginRequest {
-  email: string;
-  password: string;
-}
-
-interface LoginResponse {
-  message: string;
-  data: {
-    accessToken: string;
-    tokenType: string;
-    expiresIn: string;
-  };
-  success: boolean;
-}
 
 export interface StudentsLoginRequest {
   email: string;
@@ -55,13 +41,6 @@ export const authApi = createApi({
     },
   }),
   endpoints: (builder) => ({
-    adminLogin: builder.mutation<LoginResponse, LoginRequest>({
-      query: (credentials) => ({
-        url: "/admin/login",
-        method: "POST",
-        body: credentials,
-      }),
-    }),
     studentLogin: builder.mutation<StudentsLoginResponse, StudentsLoginRequest>({
       query: (credentials) => ({
         url: "/students/login",
@@ -72,4 +51,4 @@ export const authApi = createApi({
   }),
 });
 
-export const { useAdminLoginMutation, useStudentLoginMutation } = authApi;
+export const { useStudentLoginMutation } = authApi;

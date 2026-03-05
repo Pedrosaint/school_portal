@@ -7,7 +7,7 @@ import {
 
 export interface AuthUser {
   name: string;
-  role: "admin" | "student";
+  role: "student";
   token: string;
 }
 
@@ -15,7 +15,10 @@ const savedUserStr = getSecureItem("user");
 let savedUser = null;
 if (savedUserStr) {
   try {
-    savedUser = typeof savedUserStr === "string" ? JSON.parse(savedUserStr) : savedUserStr;
+    savedUser =
+      typeof savedUserStr === "string"
+        ? JSON.parse(savedUserStr)
+        : savedUserStr;
   } catch {
     savedUser = null;
   }

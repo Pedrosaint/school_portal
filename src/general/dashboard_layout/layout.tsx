@@ -29,7 +29,7 @@ const DashboardLayout = () => {
 
       {/* Main Content */}
       <div className="flex-1 flex flex-col overflow-hidden">
-        <Header role={user?.role} setMobileOpen={setMobileOpen} user={user} />
+        <Header setMobileOpen={setMobileOpen} />
 
         {/* Scrollable Content */}
         <div className="flex-1 overflow-y-auto">

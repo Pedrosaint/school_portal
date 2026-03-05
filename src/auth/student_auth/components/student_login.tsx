@@ -1,12 +1,11 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useState } from "react";
 import { useDispatch } from "react-redux";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { loginSuccess } from "../../slice/auth.slice";
-import { useStudentLoginMutation } from "../../admin_auth/api/authApi";
 import { setSecureItem } from "../../../utils/secureStorage";
-
+import { useStudentLoginMutation } from "../api/authApi";
 
 const StudentLogin = () => {
   const navigate = useNavigate();
@@ -55,9 +54,6 @@ const StudentLogin = () => {
 
   return (
     <div className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 flex items-center justify-center p-4">
-      <h1 className="absolute top-15 left-1/2 transform -translate-x-1/2 text-[#0A2240] text-2xl font-semibold font-inter">
-        <Link to="/">Return to Home</Link>
-      </h1>
 
       <div className="bg-white rounded-2xl shadow-xl p-8 w-full max-w-md">
         <div className="text-center mb-8">
